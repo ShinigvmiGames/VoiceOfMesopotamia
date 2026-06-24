@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f6f0;
+  --foreground: #191320;
+  --muted: #f1ede4;
+  --muted-foreground: #69636d;
+  --border: #ded5c5;
+  --primary: #5b2677;
+  --primary-strong: #43165f;
+  --primary-soft: #efe4f5;
+  --gold: #d7a84f;
+  --gold-strong: #8b641d;
+  --gold-soft: #fbefd0;
+  --accent: #b92735;
+  --accent-soft: #f8e2e4;
+  --accent-soft-strong: #f0c9cd;
+  --ring: #d8b761;
+  --surface: #fffdf7;
+  --ink-soft: #2b2430;
+}
+
+html[data-theme="dark"] {
+  --background: #0f0b15;
+  --foreground: #f8f3ff;
+  --muted: #1d1727;
+  --muted-foreground: #b9afc4;
+  --border: #362b43;
+  --primary: #8f49b5;
+  --primary-strong: #b874d9;
+  --primary-soft: #2b1937;
+  --gold: #d7a84f;
+  --gold-strong: #f0cf78;
+  --gold-soft: #332516;
+  --accent: #e05763;
+  --accent-soft: #351b22;
+  --accent-soft-strong: #4b222d;
+  --ring: #d8b761;
+  --surface: #17121f;
+  --ink-soft: #120d19;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, var(--ambient-primary), transparent 34rem),
+    linear-gradient(180deg, var(--surface) 0%, var(--background) 58%, var(--muted) 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+  overflow-x: hidden;
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at top left, var(--ambient-primary), transparent 34rem),
+    linear-gradient(180deg, #0f0b15 0%, var(--background) 58%, #100b16 100%);
+}
+
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-slate-50,
+html[data-theme="dark"] .bg-stone-50 {
+  background-color: var(--surface) !important;
+}
+
+html[data-theme="dark"] .hover\:bg-white:hover {
+  background-color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .bg-slate-100,
+html[data-theme="dark"] .bg-rose-50,
+html[data-theme="dark"] .bg-emerald-50 {
+  background-color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .text-slate-700,
+html[data-theme="dark"] .text-rose-700,
+html[data-theme="dark"] .text-emerald-700 {
+  color: var(--foreground) !important;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  color-scheme: dark;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--primary-soft);
+  color: var(--primary-strong);
+}
+
+.container-page {
+  width: min(1180px, calc(100vw - 32px));
+  margin-inline: auto;
+}
+
+.section-y {
+  padding-block: 88px;
+}
+
+.hero-image-overlay {
+  background:
+    linear-gradient(90deg, rgba(11, 26, 25, 0.86), rgba(11, 26, 25, 0.58) 46%, rgba(11, 26, 25, 0.16)),
+    linear-gradient(180deg, rgba(11, 26, 25, 0.1), rgba(11, 26, 25, 0.7));
+}
+
+.page-grid {
+  background-image:
+    linear-gradient(rgba(91, 38, 119, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 38, 119, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.globe-hero {
+  --globe-spin: 0deg;
+  --globe-shift: 0px;
+  --globe-roll: 0deg;
+}
+
+.star-field {
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.9) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 72% 16%, rgba(255, 255, 255, 0.55) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 88% 62%, rgba(255, 255, 255, 0.72) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 34% 76%, rgba(255, 255, 255, 0.5) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 57% 44%, rgba(215, 168, 79, 0.55) 0 1px, transparent 1.5px);
+  background-size: 240px 240px, 310px 310px, 420px 420px, 280px 280px, 360px 360px;
+}
+
+.globe-shell {
+  transform:
+    translate(-24%, -50%)
+    rotateZ(calc(-18deg + var(--globe-roll)))
+    rotateY(var(--globe-spin));
+  transform-style: preserve-3d;
+}
+
+.globe-texture {
+  background-image: url("/earth-texture.jpg");
+  background-size: 230% 100%;
+  background-position: var(--globe-shift) center;
+}
+
+.fade-in {
+  animation: fade-in 0.58s ease both;
+}
+
+.slide-up {
+  animation: slide-up 0.62s ease both;
+}
+
+.delay-1 {
+  animation-delay: 0.08s;
+}
+
+.delay-2 {
+  animation-delay: 0.16s;
+}
+
+.delay-3 {
+  animation-delay: 0.24s;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .section-y {
+    padding-block: 64px;
+  }
+}

@@ -1,0 +1,202 @@
+
+
+===== SEITE 1 =====
+
+Konzeptpapier – Voice of Mesopotamia
+Version 1.0 – Entwurf
+1. Projektübersicht
+Voice of Mesopotamia ist ein digitales Netzwerk, das die weltweite
+assyrisch/chaldäisch/aramäische Gemeinschaft durch eine zentrale Plattform vereinen
+soll. Das Projekt umfasst eine Mobile App (iOS und Android) sowie eine Webplattform,
+die Menschen, Organisationen, Parteien und Institutionen des
+assyrisch/chaldäisch/aramäischen Volkes miteinander verbindet.
+Die Plattform dient als zentrale digitale Infrastruktur, um Kommunikation, Vernetzung
+und Zusammenarbeit innerhalb der Gemeinschaft zu stärken unabhängig davon, ob
+Personen in der Heimat oder in der Diaspora leben.
+2. Hintergrund & Motivation
+Das assyrisch/chaldäisch/aramäische Volk ist seit über einem Jahrhundert durch
+politische Verfolgung, Kriege und Migration weltweit verstreut. Trotz kultureller Stärke
+fehlt eine zentrale Plattform, die:
+• Menschen in der Diaspora mit der Heimat verbindet,
+• Organisationen miteinander vernetzt,
+• politische und gesellschaftliche Strukturen stärkt,
+• und Ressourcen für den Wiederaufbau der Heimat bündelt.
+Voice of Mesopotamia schließt diese Lücke durch ein sicheres, strukturiertes und
+zweckorientiertes Netzwerk, das sowohl Diaspora als auch Heimat verbindet und
+langfristig politische, wirtschaftliche und gesellschaftliche Stärke ermöglicht.
+
+
+===== SEITE 2 =====
+
+3. Zielgruppe
+Die Plattform richtet sich an:
+Einzelpersonen
+• Assyrer/Chaldäer/Aramäer in der Diaspora und Heimatregion
+• Aktivisten, Fachleute, Akademiker, Studierende, Freiwillige
+• Unterstützer*innen für Entwicklung, Politik und Sicherheit
+• Personen, die Projekte in der Heimat finanziell fördern wollen
+Organisationen & Institutionen
+• Politische Parteien
+• Militärische Selbstschutzkräfte / Sicherheitsorganisationen
+• Kulturelle Vereine
+• Kirchen & kirchliche Einrichtungen
+• Wohltätige Organisationen, NGOs
+4. Vision & Leitbild
+Voice of Mesopotamia soll zur digitalen Heimat aller Assyrer/Chaldäer/Aramäer werden.
+Ziel ist die Schaffung einer modernen, globalen Infrastruktur, die Identität stärkt, Wissen
+vernetzt, Projekte finanziert und Kooperation ermöglicht.
+Langfristig soll das Netzwerk die Grundlage für gesellschaftliche Selbstverwaltung,
+politische Autonomie und Wiederaufbauarbeit in den Heimatgebieten bilden.
+
+
+===== SEITE 3 =====
+
+5. Ziele der Plattform
+Hauptziele
+• Globale Vernetzung auf persönlicher, organisatorischer und politischer Ebene
+• Förderung von Zusammenarbeit, Planung und strategischer Entwicklung
+• Aufbau von Vertrauensstrukturen zwischen Volk und Organisationen
+• Finanzielle Unterstützung von Projekten in der Heimat
+• Ermöglichung schneller Kommunikation zwischen Volk und Organisationen
+Nebenziele
+• Aufbau eines Netzwerkes für berufliche Kontakte
+• Schaffung einer sicheren, vertrauenswürdigen digitalen Anlaufstelle
+• Ermöglichung schneller Kommunikation zwischen Volk und Organisationen
+6. Hauptfunktionen des Systems
+6.1 Registrierung & Profilverwaltung
+Benutzer registrieren sich über:
+• Mobile App oder Website
+• E-Mail, Telefonnummer oder sichere OAuth-Optionen
+Im Profil werden abgefragt und angezeigt (Optional und eingeschränkt sichtbar):
+• Herkunft (z. B. Tur Abdin, Hakkari, Niniveh, Urmia, Khabur etc.)
+• aktueller Wohnort
+• Berufsgruppe / beruflicher Hintergrund
+• Sprachkenntnisse
+• Zugehörigkeiten (kirchlich, politisch, organisatorisch)
+• Interessen oder Spezialisierungen
+
+
+===== SEITE 4 =====
+
+• Kontaktoptionen (bei älteren Menschen)
+• Ziel: Klare, strukturierte Profile, die Vernetzung erleichtern, ohne Social-Media-
+Charakter (keine Posts, keine Feeds).
+6.2 Organisationsprofile
+Eigene Bereiche für:
+• Politische Parteien
+• Militärische oder sicherheitsrelevante Gruppen
+• Vereine, Stiftungen, Kultureinrichtungen
+• Kirchen
+• Hilfsorganisationen
+Jede Organisation erhält:
+• Beschreibung
+• Kontaktmöglichkeiten
+• Standort(e)
+• Ansprechpartner
+• Kommunikationsbereich (z. B. Nachrichten an Mitglieder)
+6.3 Such- und Filterfunktion
+Eine zentrale Suchmaschine mit Filtern nach:
+• Region / Herkunft
+• beruflicher Expertise
+• Organisation / Partei
+• Standort
+
+
+===== SEITE 5 =====
+
+• Interessen
+• Fähigkeiten/Skills
+• Rolle (z. B. Freiwilliger, Aktivist, Experte, Gemeindemitglied)
+Ziel: Es soll so leicht wie möglich sein, genau die Person oder Organisation zu finden, die
+man braucht.
+6.4 Kommunikationsfunktionen
+• 1:1 Chat
+• Organisation → Nutzer Nachrichten
+• Kein öffentlicher Feed, keine Foto/Video-Posts
+• Fokus auf direkter Kooperation, nicht Social Media
+6.5 Finanzierungsfunktion / Abonnement
+Die Plattform bietet:
+• Kostenpflichtiges Monats- oder Jahresabonnement
+• Spendenoptionen, klar kategorisiert (Wirtschaft, politische Arbeit,
+Sicherheitskräfte, humanitäre Projekte etc.)
+• Transparenz über Mittelverwendung
+Ziel: Eine stabile, moderne Finanzierungsmethode, um die Heimat nachhaltig zu
+unterstützen.
+6.6 Weltkarte der Community
+Interaktive Karte mit:
+• Markierungen, wo Assyrer/Chaldäer/Aramäer leben
+• Organisationen im globalen Netzwerk
+
+
+===== SEITE 6 =====
+
+• Heimatregionen (informativ)
+Datenschutzfreundlich umgesetzt:
+• Standort optional
+• Präzision skalierbar (Stadt statt exakter Adresse)
+6.7 Admin- und Moderationssystem
+• Überprüfung von Organisationsprofilen (Authentizität)
+• Sicherheits- und Community-Management
+• Rollen & Berechtigungen für Teammitglieder
+7. Technische Plattformen
+Mobile Apps
+• iOS App (Apple App Store)
+• Android App (Google Play Store)
+• Einheitliches UI/UX-Design
+Web-Plattform
+• Browserbasiert
+• Vollständiger Funktionsumfang wie die App
+• Zugriff ohne Installation
+
+
+===== SEITE 7 =====
+
+8. Design & UX
+Designprinzipien:
+• Minimalistisch & Modern
+• Professionell, seriös, unaufdringlich
+• Klare Struktur, kulturell inspiriert, ohne überladen zu wirken
+• Dezente Farbakzente, die kulturelle Identität widerspiegeln
+• Fokus auf Funktion, nicht auf Ablenkung
+• Einfache Bedienung für alle Altersgruppen
+9. Monetarisierungsmodell & Finanzierung
+Das Projekt finanziert sich über:
+• Monatliches Abonnement (z. B. 3 – 10 €) & Freiwillige Spenden
+• Projektgebundene Investitionen
+Das Geld fließt transparent in:
+• Wirtschaftsförderung der Heimat
+• Politische Bestrebungen
+• Sicherheitskräfte, Selbstschutz & Stabilität
+• Aufbau von Infrastruktur und Bildung
+Der Fokus liegt auf Vertrauen, Transparenz und strategischem Einsatz der Gelder.
+10. Datenschutz & Sicherheit
+• Da personenbezogene Daten sensibel sind, gelten strengste
+Sicherheitsstandards:
+• (Europäische) DSGVO-konforme Datenspeicherung
+• Verschlüsselte Kommunikation/Datenübertragung
+
+
+===== SEITE 8 =====
+
+• Sichere Authentifizierung
+• Sichtbarkeitsoptionen für Nutzer (privat/öffentlich)
+• Minimierung von Datenrisiken
+• Keine Weitergabe an Dritte
+11. Roadmap
+Phase 1 – Konzept & Planung
+• Fertigstellung von Manifest, Konzeptpapier, Lastenheft und UI/UX Prototypen
+Phase 2 – Entwicklung (MVP)
+• Registrierung/Anmeldung, Profile, Organisationsseiten, Chat (Einzel- und
+Gruppenchat), Suchfunktion, Subscription/Abonnement-System
+Phase 3 – Erweiterungen
+• Kartenfunktion, Admin/Mod-System, Spendenbereich, Webplattform
+Phase 4 – Skalierung & Community-Aufbau
+• Internationale Kampagnen, Mehrsprachigkeit (Englisch, Deutsch, Schwedisch,
+Arabisch usw.), Community-Ausbau
+12. Zukunftsperspektive
+Langfristig soll Voice of Mesopotamia:
+die zentrale digitale Infrastruktur des Volkes wird, politische und gesellschaftliche
+Organisation stärken, wirtschaftliche Projekte koordinieren, der Jugend eine klare
+Identitäts- und Vernetzungsbasis bieten, und Schritt für Schritt den Weg zu einer
+selbstverwalteten Zukunft ebnen.
+Ende des Konzeptpapiers – Version 1.0
